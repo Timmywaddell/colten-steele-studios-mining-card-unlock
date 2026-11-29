@@ -2,12 +2,15 @@
 
 ## $42 mining GPU. Full 27B AI. 1080p Windows gaming.
 
+**NEW — 30 November 2026: nearly 20 tokens/s and automatic CUDA integrity checks between replies.** [See the new live benchmark and replication challenge](docs/queen-turn-priming-20261130.md).
+
 **Project Queen:** an approximately $198 secondhand Windows workstation combining a P102-100, a GT 1030, and just 8 GB of system RAM.
 
 | What we achieved | Evidence |
 |---|---|
-| Bonsai 2.5 27B on the P102-100 | **18.94 tokens/s**, 32K configured context |
-| Two independent local AI engines | Persistent CUDA Whisper on the GT 1030 alongside Bonsai |
+| Bonsai 2.5 27B on the P102-100 | **19.86 tokens/s** short decode sample; earlier 18.94 tokens/s, 32K configured context |
+| Automatic per-turn CUDA integrity checks | **11 successful checks** (8 before requests, 3 after replies); both physical PCIe ends Gen2 x4 at completion |
+| Two independent local AI engines | Earlier co-resident CUDA Whisper on GT 1030 alongside Bonsai; now manual-only startup |
 | Memory optimization | Approximately 5.5 GiB available RAM in a later dual-AI snapshot |
 | Windows mining-GPU PCIe Gen2 x4 | **3,049/3,049 sampled physical endpoint/root observations** over 2 h 36 min |
 | GTA V on the same Windows PC | **70–75 FPS at 1080p**, owner-observed, not a controlled average |
@@ -28,9 +31,18 @@
 
 This repository is organized **by card and by test**. We distinguish an upstream method we reproduced from a method we invented, a functional unlock-state observation from a proven performance gain, and direct PCIe bandwidth from application performance. **See the [reboot and restart evidence table](docs/reboot-status.md)** for the precise difference between P104's verified manual after-reboot activation and CMP 70HX's successful unlock reproduction on separate boot media.
 
-## Latest update — 28 November 2026: Project Queen, from mining GPU to local AI workstation
+## Latest update — 30 November 2026: from successful first answer to repeatable local AI
 
-**Full 27B reasoning on a $42 mining GPU.** Queen now runs Bonsai 2.5 27B with 32K configured context on the P102-100, plus persistent CUDA Whisper on a separate GT 1030, on Windows with only 8 GB RAM. Measured decode: 18.94 tokens/s. A later snapshot retained ~5.5 GiB available RAM with both engines resident. The current run recorded 3,049/3,049 sampled physical Gen2 x4 observations across 2 h 36 min.
+A live application now automatically runs bounded CUDA transfer and arithmetic checks before a request and after a complete reply. All eight pre-request checks and three of four post-reply opportunities passed; one was safely skipped while a connection was active. A short model task reached **19.86 decode tokens/s**. Four of eight logged turns ended at the output-length limit, so reliable completion and elimination of the initial low-clock phase remain open.
+
+- [New technical report: automatic per-turn priming, measured results and limitations](docs/queen-turn-priming-20261130.md)
+- [Sanitized live event CSV](data/queen-turn-priming-20261129.csv)
+
+We may be among the first to document this particular low-cost Windows mining-GPU gaming, Godot, 27B local AI and per-turn physical PCIe/CUDA verification combination. Global priority is not established. Our goal is independent reproduction, not an unsupported world-first label.
+
+## Earlier update — 28 November 2026: Project Queen, from mining GPU to local AI workstation
+
+**Full 27B reasoning on a $42 mining GPU.** In the 28 November configuration, Queen ran Bonsai 2.5 27B with 32K configured context on the P102-100, plus persistent CUDA Whisper on a separate GT 1030, on Windows with only 8 GB RAM. Measured decode: 18.94 tokens/s. A later snapshot retained ~5.5 GiB available RAM with both engines resident. That run recorded 3,049/3,049 sampled physical Gen2 x4 observations across 2 h 36 min.
 
 - [Queen Windows AI: measured results, exact configuration and replication recipe](docs/queen-windows-ai.md)
 - [Measurement CSV](data/queen-ai-20261128.csv) · [Complete 3,049-row sanitized PCIe trace](data/queen-physical-pcie-20261128.csv)
