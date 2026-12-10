@@ -1,5 +1,10 @@
 # Colten Steele Studios Mining Card Unlock Project
 
+## New — 10 December 2026: Project Dino P102-100 on Linux
+
+**Physical PCIe Gen2 ×4 under CUDA verified:** both GPU and upstream port at 5 GT/s ×4, 120 seconds of repeated checks, 94/94 compute and 93/93 transfer-program passes. 32 MiB H2D 0.8047 → **1.5508 GB/s**, D2H 0.8354 → **1.6740 GB/s**. All 563 samples per endpoint remained Gen2; peak 38°C, 100% recorded fan, 250 W limit. This is a potential first documented configuration, not proven global priority or reboot persistence. [Technical report and prior art](docs/dino-p102-linux-gen2-20261210.md) · [Sanitized benchmark CSV](data/dino-p102-linux-gen2-20261210.csv).
+
+
 ## $42 mining GPU. Full 27B AI. 1080p Windows gaming.
 
 **NEW — 30 November 2026: nearly 20 tokens/s and automatic CUDA integrity checks between replies.** [See the new live benchmark and replication challenge](docs/queen-turn-priming-20261130.md).
