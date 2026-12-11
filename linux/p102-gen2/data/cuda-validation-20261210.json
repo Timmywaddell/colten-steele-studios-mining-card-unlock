@@ -1,0 +1,135 @@
+{
+  "measurement_utc": "2026-12-10T12:43:50.941825+00:00",
+  "description": "P102-100 Linux Gen 2 x4 repeated CUDA validation",
+  "scope": "Repeated short CUDA transfers and correctness checks; not continuous heavy compute.",
+  "hardware": {
+    "gpu": "NVIDIA P102-100 (GP102 Pascal)",
+    "gpu_pci_id": "10de:1b07",
+    "upstream_pci_id": "8086:1901",
+    "motherboard": "ASUS B250 Mining Expert",
+    "cpu": "Intel Core i5-7500"
+  },
+  "software": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "kernel": "7.0.0-31-generic",
+    "nvidia": "580.196.07",
+    "cuda": "12.9",
+    "cuda_target": "sm_61",
+    "compiler": "GCC 13.3.0"
+  },
+  "validation": {
+    "passed": true,
+    "scope": "Repeated short CUDA transfers and correctness checks; not continuous heavy compute.",
+    "loaded_link_sample_counts": {
+      "gpu": {
+        "1042": 187
+      },
+      "upstream": {
+        "1042": 187
+      }
+    },
+    "completed_runs": {
+      "smoke": 94,
+      "transfer": 93
+    },
+    "peak_temperature_c": 38,
+    "elapsed_seconds": 120.04468847101089
+  },
+  "bandwidth_GBps": {
+    "1MiB_D2H": {
+      "runs": 93,
+      "median_of_run_medians": 1.6688,
+      "min_run_median": 1.661,
+      "max_run_median": 1.6996
+    },
+    "1MiB_H2D": {
+      "runs": 93,
+      "median_of_run_medians": 1.5462,
+      "min_run_median": 1.4286,
+      "max_run_median": 1.5468
+    },
+    "32MiB_D2H": {
+      "runs": 93,
+      "median_of_run_medians": 1.674,
+      "min_run_median": 1.6454,
+      "max_run_median": 1.705
+    },
+    "32MiB_H2D": {
+      "runs": 93,
+      "median_of_run_medians": 1.5508,
+      "min_run_median": 1.5404,
+      "max_run_median": 1.551
+    },
+    "8MiB_D2H": {
+      "runs": 93,
+      "median_of_run_medians": 1.6741,
+      "min_run_median": 1.6503,
+      "max_run_median": 1.7051
+    },
+    "8MiB_H2D": {
+      "runs": 93,
+      "median_of_run_medians": 1.5511,
+      "min_run_median": 1.526,
+      "max_run_median": 1.5512
+    }
+  },
+  "comparison_32MiB_gen1_GBps": {
+    "H2D": 0.8047,
+    "D2H": 0.8354
+  },
+  "all_link_samples": {
+    "gpu": {
+      "1042": 563
+    },
+    "upstream": {
+      "1042": 563
+    }
+  },
+  "temperature_c": {
+    "min": 28,
+    "max": 38
+  },
+  "power_limits_w": [
+    250
+  ],
+  "fan_targets": [
+    100
+  ],
+  "fan_reported": [
+    100
+  ],
+  "fan_rpm_min": 3284,
+  "fan_rpm_max": 3306,
+  "final_link": {
+    "gpu": {
+      "speed": "5.0 GT/s PCIe",
+      "width": 4,
+      "raw_lnksta": "1042"
+    },
+    "upstream": {
+      "speed": "5.0 GT/s PCIe",
+      "width": 4,
+      "raw_lnksta": "1042"
+    }
+  },
+  "errors": {
+    "endpoint_aer_totals": {
+      "correctable": 0,
+      "nonfatal": 0,
+      "fatal": 0
+    },
+    "upstream_aer_counters_available": false,
+    "new_xid_aer_error_lines": []
+  },
+  "provenance": {
+    "original_analysis_sha256": "a8396f73c7ab24c13d7f5030c7a21e49da53a36cc269ecb20ed43de1171bbb1f",
+    "preserved_evidence_archive_sha256": "a6d9c1bdc581c4da7ef35ca0824e8e97bdcbfad8cd8c7429418f2d99a059c2af",
+    "focused_source_sha256": "d824f471d8f3f0099087af1f6cccf221ebb8faa567ebcb4b83945c01e4c14d96"
+  },
+  "qualification": {
+    "clean_boot_recipe": false,
+    "automatic_reboot_recovery": false,
+    "continuous_heavy_compute": false,
+    "global_priority_established": false
+  }
+}

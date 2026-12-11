@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "date_local": "2026-12-12",
+  "timezone": "Asia/Bangkok",
+  "verification_utc": "2026-12-11T18:10:14.1359221Z",
+  "project": "Queen",
+  "platform": "Windows",
+  "game": "Mobile Legends: Bang Bang",
+  "package": "com.mobile.legends",
+  "game_version": "2.2.23.12351",
+  "runtime": {
+    "name": "BlueStacks",
+    "version": "5.22.166.1003",
+    "instance": "Pie64",
+    "cpu_cores": 4,
+    "allocated_ram_mb": 12288,
+    "host_ram_gb": 24,
+    "performance_mode": "High Performance",
+    "display_width": 1920,
+    "display_height": 1080,
+    "dpi": 240,
+    "graphics_renderer": "Vulkan & OpenGL",
+    "high_fps": true,
+    "fps_limit": 100,
+    "vsync": false
+  },
+  "renderer": "NVIDIA P102-100/PCIe/SSE2",
+  "driver": "582.78",
+  "display_gpu": "GeForce GT 1030",
+  "physical_link": {
+    "gpu_generation": 2,
+    "gpu_width": 4,
+    "upstream_generation": 2,
+    "upstream_width": 4,
+    "training": false,
+    "sample_age_seconds": 0.497
+  },
+  "gpu_snapshot": {
+    "temperature_c": 45,
+    "fan_percent": 100,
+    "power_limit_w": 250,
+    "power_draw_w": 81.42,
+    "utilization_percent": 46,
+    "memory_used_mb": 1085
+  },
+  "fps_spot_observations": [
+    {
+      "scene": "lobby",
+      "fps": 90
+    },
+    {
+      "scene": "skin-selection menu",
+      "fps": 41
+    }
+  ],
+  "fps_scope": "Individual menu observations; no controlled in-match average or low-percentile measurement.",
+  "ai_handoff": {
+    "installed": true,
+    "previous_hold_preserved": true,
+    "model_engines_running": 0,
+    "full_live_ai_game_ai_cycle_verified": false
+  },
+  "restart_scope": "BlueStacks restarted; Windows and GPU driver were not restarted for this update."
+}

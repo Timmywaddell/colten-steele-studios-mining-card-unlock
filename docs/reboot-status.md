@@ -1,5 +1,7 @@
 # Boot, reboot recovery and reversible operation — P104, CMP 70HX and P102
 
+**P102 Linux update — 10 December 2026:** [Dino achieved physical Gen 2 ×4 with 187 successful CUDA programs](../linux/p102-gen2/README.md), and later records retained the working same-boot link. This Linux result is separate from Queen’s measured Windows restart below; repeated Linux warm/cold restart qualification remains on the [roadmap](../ROADMAP.md#p102-100-linux-follow-up).
+
 The phrase **"reboot-able unlock"** can describe two different achievements:
 1. The same environment can boot safely, then a user can deliberately reapply the unlock and verify operation.
 2. An unlock activates and validates **automatically** every time the system boots without human intervention.

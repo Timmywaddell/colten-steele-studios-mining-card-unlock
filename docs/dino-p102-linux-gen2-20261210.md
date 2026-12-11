@@ -1,5 +1,7 @@
 # Project Dino — physical NVIDIA P102-100 PCIe Gen2 ×4 on Linux, verified with CUDA
 
+**Expanded Linux publication — 12 December 2026:** [Lead result and configuration](../linux/p102-gen2/README.md) · [Replication and verification guide](../linux/p102-gen2/REPLICATION.md) · [Observed initialization sequence and exact source](../linux/p102-gen2/OBSERVED-SEQUENCE.md) · [Supporting Dino Bonsai 2.5 optimization](../linux/bonsai-2.5-mtp/README.md). This dated report preserves the original result.
+
 **Colten Steele Studios — 10 December 2026 | Live engineering milestone**
 
 We measured a real 5.0 GT/s ×4 PCIe link on a Pascal GP102 P102-100 mining GPU under Linux, with pinned host/device CUDA transfers and numerical computation verification. This is our first documented live Linux P102 result and a **potential first publicly documented combination** of this card, NVIDIA R580.196.07, Linux 7.0.0-31, the post-initialization correction and the measured workload below. Searches for earlier reports found Linux P104 and Windows P102 results, but global priority is not established. Earlier P102 Linux reports may exist; we welcome dated counterexamples and independent replication.
