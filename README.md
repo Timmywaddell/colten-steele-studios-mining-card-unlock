@@ -37,6 +37,14 @@ The new Linux area includes the **exact final correction source**, its SHA-256, 
 
 “Our first recorded stable and usable” describes this project's dated CUDA result. The guide distinguishes its demonstrated same-boot state from a complete clean-boot installer and repeated reboot qualification. PCIe bandwidth is measured separately from FPS and AI token rate.
 
+## New Windows result — Queen: 27B Smart AI at 51 tokens/s
+
+**21 December 2026:** Our Windows P102-100 (10 GB) ran the PrismML Bonsai 2.5 27B MTP profile with a 32K configured context. Three matched high-reasoning requests passed on both profiles. Weighted generation rose from **19.32 to 51.09 tokens/s (2.64×)**; total request time fell from **62.682 to 27.059 seconds**. A separate 17-token coding test with reasoning off reached **61.57 tokens/s**.
+
+Could this be a world-first documented Windows P102-100 result at this speed? Worldwide priority remains unverified. Gen 2 ×4 was confirmed at hardware admission, while loaded NVIDIA-SMI samples showed Gen 1 ×4; continuous physical Gen 2 during these speed tests is not established. The benchmark is verified; permanent MTP deployment, reboot and full game/AI integration acceptance remain pending.
+
+**[Read the Windows MTP benchmark and replication parameters](docs/queen-windows-mtp-20261221.md)** · [Sanitized measurements](data/queen-windows-mtp-20261221.csv) · [Studio research site](https://headless-fzilvlsgnve-timmywaddell1-140d.wix-site-host.com/)
+
 ## Explore the results
 
 | Area | What is documented | Start here |
@@ -45,6 +53,7 @@ The new Linux area includes the **exact final correction source**, its SHA-256, 
 | Dino Bonsai 2.5 optimization | Native MTP: **21.38 → 64.25 tokens/s** on the matched counting request; later **64.44 tokens/s** repetition | [Exact profile and benchmark](linux/bonsai-2.5-mtp/README.md) |
 | Queen Mobile Legends on Windows | **1080p**, P102 rendering, Gen 2 ×4, BlueStacks Pie64 settings and AI/game resource sharing | [Setup and results](docs/queen-mobile-legends-p102-1080p-20261212.md) |
 | Queen Windows GTA V and Godot | Dual-GPU rendering, owner-observed 70–75 FPS GTA V at 1080p, original city functionality | [Windows P102 report](cards/p102-100.md) |
+| **Queen Windows MTP — 21 December** | **19.32 → 51.09 t/s Smart**, 61.57 t/s short coding peak; 32K, matched correctness checks | [Windows MTP evidence](docs/queen-windows-mtp-20261221.md) |
 | Queen Windows local AI | Full Bonsai 2.5 27B, 32K configured context, GPU speech and physical-link observations | [Windows AI recipe](docs/queen-windows-ai.md) |
 | P104-100 Linux | Gen 2 ×4 transfer measurements and manual reactivation after reboot | [P104 research](cards/p104-100.md) |
 | CMP 70HX Linux | Reproduced unlocked selector state, BF16/FP16 tensor computation and local inference | [CMP 70HX research](cards/cmp-70hx.md) |
@@ -105,4 +114,4 @@ The research builds on [KODAMA Technology's Windows P102 work](https://github.co
 
 [Public research site](https://headless-fzilvlsgnve-timmywaddell1-140d.wix-site-host.com) · [Linux research area](linux/README.md) · [All issues](https://github.com/Timmywaddell/colten-steele-studios-mining-card-unlock/issues)
 
-*Colten Steele Studios · First publication 21 November 2026 · Updated 12 December 2026, Thailand*
+*Colten Steele Studios · First publication 21 November 2026 · Updated 21 December 2026, Thailand*
