@@ -1,0 +1,11 @@
+profile,task,reasoning_effort,prompt_tokens,prefill_ms,generated_tokens,decode_ms,decode_tokens_per_second,request_wall_ms,draft_tokens,accepted_draft_tokens,correct
+smart-original,arithmetic,xhigh,65,2570.31,49,2414.902,19.87658298,5013,,,1
+smart-mtp,arithmetic,xhigh,65,2223.332,52,1060.164,48.10576477,3289,48,35,1
+smart-original,structured-reasoning,xhigh,169,4097.423,297,15125.667,19.56938494,19638,,,1
+smart-mtp,structured-reasoning,xhigh,169,3078.443,301,5750.221,52.17190783,9008,264,213,1
+smart-original,engineering-review,xhigh,162,4130.22,640,33494.265,19.07789289,38031,,,1
+smart-mtp,engineering-review,xhigh,162,3040.353,583,11509.112,50.56862771,14762,525,408,1
+mtp-short,count-1-to-30,off,25,12302.856,110,2009.936,54.23058247,14319,84,81,1
+mtp-short,python-square,off,25,788.849,17,259.857,61.57232632,1204,12,12,1
+mtp-short,arithmetic,off,25,786.601,3,66.179,30.22106711,1013,3,1,1
+mtp-short,engineering-json,off,66,988.452,58,978.896,58.2288619,2124,45,42,1
